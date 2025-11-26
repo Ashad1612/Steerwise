@@ -1,0 +1,5 @@
+"""
+Test suite for unified multi-cloud architecture
+"""
+
+__version__ = "1.0.0"
